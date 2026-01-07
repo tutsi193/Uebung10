@@ -46,7 +46,7 @@ public class H2_main {
 		git add .
 		git commit -m "first commit"
 		git branch -M main
-		git remote set-url origin git@github.com:tutsi193/Uebung10.git
+		git remote add origin git@github.com:tutsi193/Uebung10.git
 		git push -u origin main*/
 	}
 }
