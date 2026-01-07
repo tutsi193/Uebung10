@@ -41,12 +41,6 @@ public class H2_main {
 		System.out.println("Nach Schritt 2: " + sp.getCurrentRow() + "," + sp.getCurrentCol());
 		*/
 		
-		/*echo "# Uebung10" >> README.md
-		git init
-		git add .
-		git commit -m "first commit"
-		git branch -M main
-		git remote add origin git@github.com:tutsi193/Uebung10.git
-		git push -u origin main*/
+		
 	}
 }
